@@ -1,6 +1,6 @@
 FROM nginx:alpine
 
 COPY index.html /usr/share/nginx/html/index.html
-COPY logo.png /usr/share/nginx/html/logo.png
+COPY logo.jpeg /usr/share/nginx/html/logo.jpeg
 
 EXPOSE 80
